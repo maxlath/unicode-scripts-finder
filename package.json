@@ -29,10 +29,10 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/maxlath/unicode-scripts-finder.git"
+    "url": "https://codeberg.org/maxlath/unicode-scripts-finder"
   },
   "bugs": {
-    "url": "https://github.com/maxlath/unicode-scripts-finder/issues"
+    "url": "https://codeberg.org/maxlath/unicode-scripts-finder/issues"
   },
-  "homepage": "https://github.com/maxlath/unicode-scripts-finder#readme"
+  "homepage": "https://codeberg.org/maxlath/unicode-scripts-finder#readme"
 }
